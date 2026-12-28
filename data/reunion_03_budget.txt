@@ -1,0 +1,23 @@
+Rachid: Merci d'être présents pour le point budget du deuxième trimestre.
+Leila: Bonjour Rachid. Les dépenses cloud ont augmenté de 15 % ce mois-ci.
+Mehdi: On pourrait peut-être changer immédiatement de fournisseur cloud pour réduire la facture.
+Leila: Non, une migration maintenant serait trop risquée pour nos clients actifs.
+Rachid: D'accord, on ne change pas de fournisseur cloud ce trimestre, on garde l'actuel.
+Mehdi: Dans ce cas, je peux auditer les serveurs inutilisés d'ici le 25 avril.
+Rachid: Excellente idée Mehdi, c'est validé.
+Leila: Pour les formations de l'équipe, j'ai proposé d'inscrire tout le monde à une conférence à Paris.
+Rachid: Ça dépasse notre enveloppe. On en rediscutera seulement si on dégage du surplus.
+Mehdi: Et pour les nouveaux ordinateurs portables des stagiaires ?
+Leila: Il faut renouveler au moins trois machines avant le 1er juin.
+Rachid: Très bien, on valide l'achat de trois ordinateurs portables pour les stagiaires.
+Leila: Je m'occupe de demander trois devis aux fournisseurs avant vendredi.
+Mehdi: Est-ce qu'on maintient l'abonnement à l'outil de design premium ?
+Rachid: On le maintient, mais on vérifie le nombre de licences actives.
+Leila: D'accord, je vais vérifier la liste des licences actives la semaine prochaine.
+Mehdi: On devrait peut-être aussi recruter un alternant pour le support client ?
+Rachid: Je note la question, mais la direction n'a pas encore validé le poste.
+Leila: Combien de temps nous reste-t-il pour soumettre le budget révisé au directeur financier ?
+Rachid: On doit lui envoyer le fichier révisé mardi 28 avril au plus tard.
+Mehdi: Je peux préparer le tableau comparatif des coûts cloud avant lundi 27 avril.
+Rachid: Parfait. Et moi je présente le budget révisé au directeur financier le 28 avril.
+Leila: Très clair, merci à tous.
