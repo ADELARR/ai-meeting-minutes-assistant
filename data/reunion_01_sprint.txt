@@ -1,0 +1,14 @@
+Salma: Bonjour à tous, on fait le point rapide pour le sprint 4.
+Youssef: Salut ! De mon côté, la page d'inscription est terminée et testée.
+Amina: Super. Par contre, il reste un bug bloquant sur la connexion mobile.
+Youssef: Oui, je peux corriger le bug de connexion mobile d'ici mercredi soir.
+Salma: Parfait, c'est noté. Et pour le déploiement en production ?
+Karim: Si le bug est corrigé mercredi, je préfère décaler la mise en production.
+Amina: Je suis d'accord, vendredi matin serait beaucoup plus sûr.
+Salma: OK, on valide : la mise en production est reportée à vendredi matin.
+Karim: Il faut aussi mettre à jour la documentation de l'API avant vendredi.
+Salma: D'accord, est-ce que quelqu'un prend la documentation ?
+Amina: Je m'en occupe, je la termine jeudi après-midi.
+Youssef: Et moi je prépare le script de test de fumée pour jeudi matin.
+Salma: Très bien. On décide aussi d'ajouter un point de vérification rapide jeudi à 17h.
+Amina: Parfait pour moi, à jeudi !
