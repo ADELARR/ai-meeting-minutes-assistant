@@ -1,0 +1,32 @@
+Tarik: On commence le post-mortem de la panne survenue hier soir entre 21h et 22h30.
+Hajar: J'ai vérifié les journaux du serveur : la base de données a saturé à cause d'une requête non indexée.
+Sami: Cette requête vient de la nouvelle fonctionnalité d'export PDF déployée mardi.
+Tarik: D'accord, la cause principale est donc clairement identifiée.
+Hajar: Il faudrait d'abord désactiver complètement l'export PDF pendant une semaine.
+Sami: Une semaine c'est long pour les commerciaux, ils l'utilisent tous les jours.
+Tarik: Bon point. Au départ je pensais le désactiver aussi, mais on va plutôt le laisser actif et limiter le nombre de lignes exportées à 500.
+Hajar: Oui, c'est beaucoup plus propre. On valide donc la limitation de l'export PDF à 500 lignes.
+Sami: Je peux ajouter l'index manquant sur la table des commandes dès demain matin.
+Tarik: Parfait Sami, fais-le en priorité.
+Hajar: De mon côté, je mets en place la limite de 500 lignes avant demain midi.
+Tarik: Et côté surveillance, pourquoi on n'a pas reçu d'alerte avant 21h20 ?
+Hajar: Le seuil d'alerte CPU était configuré à 95 %, ce qui est trop élevé.
+Sami: On devrait le baisser à 75 %.
+Tarik: OK, c'est acté : on abaisse le seuil d'alerte CPU à 75 %.
+Hajar: Il faudra reconfigurer les alertes dans Grafana, je peux le faire jeudi.
+Tarik: Merci. On doit aussi rédiger un court message d'excuse pour les clients affectés.
+Sami: Est-ce que le service client s'en charge ou c'est nous ?
+Tarik: Je vais demander à l'équipe support, donc pas d'échéance fixée ici pour l'instant.
+Hajar: Doit-on prévoir un test de charge avant chaque mise en production majeure ?
+Tarik: Oui, on valide cette règle : un test de charge sera obligatoire avant chaque mise en production majeure.
+Sami: Il faudra aussi documenter cette procédure de test dans le wiki interne.
+Hajar: Bonne idée, quelqu'un devra écrire cette page wiki, on verra plus tard qui la prend.
+Tarik: Autre point : on pourrait augmenter la taille du serveur de base de données dès ce mois-ci.
+Sami: Attendons de voir l'effet de l'index avant de payer plus cher.
+Tarik: Tout à fait, on ne change pas la taille du serveur pour l'instant.
+Hajar: Faut-il aussi faire une revue complète de toutes les autres requêtes SQL ?
+Tarik: Ce serait utile, mais on n'a pas encore décidé du créneau pour la planifier.
+Sami: Moi je vais vérifier les sauvegardes automatiques d'hier soir pour être sûr qu'elles sont intactes, aujourd'hui à 16h.
+Tarik: Merci Sami. On refait un point de suivi lundi prochain à 10h pour vérifier que tout est stable.
+Hajar: Parfait pour moi.
+Sami: Compris, à lundi !
