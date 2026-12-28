@@ -1,0 +1,23 @@
+{
+  "decisions": [
+    "Reporter la mise en production à vendredi matin.",
+    "Ajouter un point de vérification rapide jeudi à 17h."
+  ],
+  "actions": [
+    {
+      "tache": "Corriger le bug de connexion mobile",
+      "responsable": "Youssef",
+      "echeance": "mercredi soir"
+    },
+    {
+      "tache": "Mettre à jour la documentation de l'API",
+      "responsable": "Amina",
+      "echeance": "jeudi après-midi"
+    },
+    {
+      "tache": "Préparer le script de test de fumée",
+      "responsable": "Youssef",
+      "echeance": "jeudi matin"
+    }
+  ]
+}
