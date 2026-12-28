@@ -1,0 +1,6 @@
+# Dépendances exactes du projet (versions imposées par les TP du cours)
+langchain-core==0.3.72
+langchain-ollama==0.3.6
+langchain-community==0.3.27
+langchain-text-splitters==0.3.9
+pydantic==2.11.9
