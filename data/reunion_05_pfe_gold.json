@@ -1,0 +1,47 @@
+{
+  "decisions": [
+    "Faire tourner tout le pipeline en local avec Ollama et le modèle qwen2.5:3b.",
+    "Organiser le projet avec un notebook principal et un dossier src/ léger.",
+    "Utiliser l'évaluation par recouvrement de mots (Jaccard) pour les décisions et les actions.",
+    "Réaliser le diagramme d'architecture en Mermaid dans le README et le notebook.",
+    "Garder l'interface Streamlit comme optionnelle après validation de l'évaluation.",
+    "Planifier la répétition orale jeudi prochain à 18h."
+  ],
+  "actions": [
+    {
+      "tache": "Rédiger le module de nettoyage et de chunking dans src/pipeline.py",
+      "responsable": "Imane",
+      "echeance": "vendredi soir"
+    },
+    {
+      "tache": "Créer le schéma Pydantic et les prompts structurés v1 et v2 avec balises transcription",
+      "responsable": "Reda",
+      "echeance": "samedi"
+    },
+    {
+      "tache": "Rédiger et relire les cinq fichiers gold d'évaluation",
+      "responsable": "Kenza",
+      "echeance": "dimanche midi"
+    },
+    {
+      "tache": "Coder le script src/evaluate.py et générer le tableau comparatif Markdown",
+      "responsable": "Imane",
+      "echeance": "lundi soir"
+    },
+    {
+      "tache": "Rédiger le README.md complet avec l'installation Ollama et les commandes d'exécution",
+      "responsable": "Amine",
+      "echeance": "mardi matin"
+    },
+    {
+      "tache": "Préparer les diapositives finales",
+      "responsable": null,
+      "echeance": null
+    },
+    {
+      "tache": "Relire le rapport final avant l'envoi à l'encadrant",
+      "responsable": null,
+      "echeance": null
+    }
+  ]
+}
