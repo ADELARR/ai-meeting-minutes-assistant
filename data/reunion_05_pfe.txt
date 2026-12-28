@@ -1,0 +1,40 @@
+Amine: Salut tout le monde, on fait notre grande réunion d'avancement sur le projet NLP de 5e année à l'EMSI.
+Imane: Bonjour Amine. Commençons par l'architecture technique : on garde bien Ollama en local avec Qwen 2.5 ?
+Reda: Oui, l'encadrant a confirmé qu'on ne doit utiliser aucune API payante ni clé cloud.
+Kenza: Parfait. Donc c'est acté : tout le pipeline tournera en local avec Ollama et le modèle qwen2.5:3b.
+Amine: Et pour la comparaison optionnelle, est-ce qu'on teste aussi qwen2.5:7b ?
+Reda: Oui, si mon PC avec 16 Go de RAM arrive à le faire tourner correctement.
+Imane: Parlons du code maintenant. Il faut que le notebook Jupyter reste simple et commenté en français pour la soutenance orale.
+Kenza: Tout à fait, je propose d'isoler la logique réutilisable dans un petit dossier src/.
+Amine: D'accord, on valide cette organisation : un notebook principal et un dossier src/ léger.
+Imane: Je peux rédiger le module de nettoyage et de chunking dans src/pipeline.py avant vendredi soir.
+Reda: Super. De mon côté, je m'occupe du schéma Pydantic et des prompts structurés v1 et v2 d'ici samedi.
+Kenza: N'oublie pas d'entourer chaque transcription par des balises XML pour éviter les injections de prompt.
+Reda: C'est noté, j'ajouterai les balises transcription dans les deux versions du prompt.
+Amine: Pour le jeu de données d'évaluation, on doit créer cinq transcriptions réalistes en français avec leurs fichiers gold.
+Imane: On devrait les répartir entre plusieurs thèmes : sprint agile, marketing, budget, incident serveur et projet étudiant.
+Kenza: Très bonne idée. Je prends la rédaction et la relecture des cinq fichiers gold pour dimanche midi.
+Amine: Comment on mesure la qualité de l'extraction pendant l'évaluation ?
+Reda: On calcule la précision et le rappel sur les décisions et les actions, puis on compte les responsables et échéances inventés.
+Imane: Est-ce qu'on utilise un modèle LLM comme juge ou une métrique lexicale simple ?
+Kenza: Une métrique de recouvrement de mots de type Jaccard est plus simple à expliquer devant le jury et ne demande aucune dépendance en plus.
+Amine: On valide l'évaluation par recouvrement de mots (Jaccard) pour les décisions et les actions.
+Reda: Il faudra aussi tester quatre variantes : prompt v1 contre v2, température 0 contre 1, avec ou sans chunking, et 3b contre 7b.
+Imane: Je peux coder le script src/evaluate.py et générer le tableau comparatif Markdown pour lundi soir.
+Amine: Excellent. Parlons du rapport écrit et du diagramme d'architecture.
+Kenza: On pourrait faire le diagramme en Mermaid directement dans le README et dans le notebook.
+Reda: Oui, c'est propre et versionnable dans Git. On valide Mermaid pour le diagramme d'architecture.
+Amine: Est-ce qu'on ajoute aussi une petite interface Streamlit à la fin ?
+Imane: Uniquement si tout le reste fonctionne sans erreur, c'est vraiment du bonus.
+Kenza: D'accord, l'interface Streamlit reste optionnelle et ne sera faite qu'après validation de l'évaluation.
+Amine: Moi je rédige le README.md complet avec les étapes d'installation Ollama et les commandes d'exécution d'ici mardi matin.
+Reda: Il faudra aussi préparer une démonstration de secours en capture d'écran au cas où Ollama soit lent le jour de la soutenance.
+Imane: Très prudent ! Mais on n'a pas encore désigné qui préparera les diapositives finales.
+Kenza: Effectivement, on décidera de la répartition des diapositives lors de la prochaine réunion.
+Amine: Concernant la répétition orale, quel jour vous arrange le mieux ?
+Reda: Jeudi prochain à 18h ça me va bien.
+Imane: Pareil pour moi, jeudi prochain à 18h.
+Kenza: C'est bon pour moi aussi. On valide la répétition orale pour jeudi prochain à 18h.
+Amine: Super. Il faudra aussi relire tout le rapport final avant l'envoi à l'encadrant, mais on fixera la date plus tard.
+Imane: D'accord, merci à tous pour le sérieux et bon courage pour la suite !
+Reda: À bientôt l'équipe !
