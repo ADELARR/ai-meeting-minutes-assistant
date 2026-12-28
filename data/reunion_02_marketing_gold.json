@@ -1,0 +1,38 @@
+{
+  "decisions": [
+    "Fixer la date de lancement officiel de l'application au 15 mai.",
+    "Garder le thème bleu sur la page d'accueil pour ce lancement."
+  ],
+  "actions": [
+    {
+      "tache": "Faire relire et corriger le texte des bannières",
+      "responsable": null,
+      "echeance": null
+    },
+    {
+      "tache": "Préparer le calendrier de publication Instagram",
+      "responsable": "Omar",
+      "echeance": "lundi prochain"
+    },
+    {
+      "tache": "Contacter deux influenceurs tech locaux",
+      "responsable": null,
+      "echeance": null
+    },
+    {
+      "tache": "Enregistrer la vidéo de démonstration de 60 secondes",
+      "responsable": "Omar",
+      "echeance": null
+    },
+    {
+      "tache": "Envoyer la newsletter aux anciens clients",
+      "responsable": "Nadia",
+      "echeance": "10 mai"
+    },
+    {
+      "tache": "Traduire la FAQ en arabe et en anglais",
+      "responsable": null,
+      "echeance": null
+    }
+  ]
+}
