@@ -1,0 +1,40 @@
+{
+  "decisions": [
+    "Laisser l'export PDF actif mais limiter le nombre de lignes exportées à 500.",
+    "Abaisser le seuil d'alerte CPU à 75 %.",
+    "Rendre un test de charge obligatoire avant chaque mise en production majeure.",
+    "Ne pas augmenter la taille du serveur de base de données pour l'instant."
+  ],
+  "actions": [
+    {
+      "tache": "Ajouter l'index manquant sur la table des commandes",
+      "responsable": "Sami",
+      "echeance": "demain matin"
+    },
+    {
+      "tache": "Mettre en place la limite de 500 lignes sur l'export PDF",
+      "responsable": "Hajar",
+      "echeance": "demain midi"
+    },
+    {
+      "tache": "Reconfigurer les alertes CPU à 75 % dans Grafana",
+      "responsable": "Hajar",
+      "echeance": "jeudi"
+    },
+    {
+      "tache": "Demander à l'équipe support de rédiger un message d'excuse pour les clients affectés",
+      "responsable": "Tarik",
+      "echeance": null
+    },
+    {
+      "tache": "Documenter la procédure de test de charge dans le wiki interne",
+      "responsable": null,
+      "echeance": null
+    },
+    {
+      "tache": "Vérifier l'intégrité des sauvegardes automatiques d'hier soir",
+      "responsable": "Sami",
+      "echeance": "aujourd'hui à 16h"
+    }
+  ]
+}
