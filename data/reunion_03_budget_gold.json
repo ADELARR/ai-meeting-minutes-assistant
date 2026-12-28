@@ -1,0 +1,34 @@
+{
+  "decisions": [
+    "Conserver le fournisseur cloud actuel pour ce trimestre.",
+    "Valider l'achat de trois ordinateurs portables pour les stagiaires.",
+    "Maintenir l'abonnement à l'outil de design premium."
+  ],
+  "actions": [
+    {
+      "tache": "Auditer les serveurs inutilisés",
+      "responsable": "Mehdi",
+      "echeance": "25 avril"
+    },
+    {
+      "tache": "Demander trois devis aux fournisseurs pour les ordinateurs portables",
+      "responsable": "Leila",
+      "echeance": "vendredi"
+    },
+    {
+      "tache": "Vérifier la liste des licences actives de l'outil de design",
+      "responsable": "Leila",
+      "echeance": "la semaine prochaine"
+    },
+    {
+      "tache": "Préparer le tableau comparatif des coûts cloud",
+      "responsable": "Mehdi",
+      "echeance": "lundi 27 avril"
+    },
+    {
+      "tache": "Présenter le budget révisé au directeur financier",
+      "responsable": "Rachid",
+      "echeance": "28 avril"
+    }
+  ]
+}
